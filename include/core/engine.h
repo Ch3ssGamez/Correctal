@@ -1,0 +1,4 @@
+#ifndef INCLUDE\CORE\ENGINE_H
+#define INCLUDE\CORE\ENGINE_H
+
+#endif /* INCLUDE\CORE\ENGINE_H */

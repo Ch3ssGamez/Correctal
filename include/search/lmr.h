@@ -1,0 +1,4 @@
+#ifndef INCLUDE\SEARCH\LMR_H
+#define INCLUDE\SEARCH\LMR_H
+
+#endif /* INCLUDE\SEARCH\LMR_H */

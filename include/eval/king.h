@@ -1,0 +1,4 @@
+#ifndef INCLUDE\EVAL\KING_H
+#define INCLUDE\EVAL\KING_H
+
+#endif /* INCLUDE\EVAL\KING_H */

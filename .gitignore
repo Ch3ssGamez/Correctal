@@ -1,0 +1,29 @@
+# Build artifacts
+bin/
+obj/
+build/
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# Visual Studio
+.vs/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp

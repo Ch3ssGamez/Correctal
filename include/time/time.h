@@ -1,0 +1,4 @@
+#ifndef INCLUDE\TIME\TIME_H
+#define INCLUDE\TIME\TIME_H
+
+#endif /* INCLUDE\TIME\TIME_H */

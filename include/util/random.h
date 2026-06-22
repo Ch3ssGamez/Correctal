@@ -1,0 +1,4 @@
+#ifndef INCLUDE\UTIL\RANDOM_H
+#define INCLUDE\UTIL\RANDOM_H
+
+#endif /* INCLUDE\UTIL\RANDOM_H */

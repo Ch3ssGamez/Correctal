@@ -1,0 +1,4 @@
+#ifndef INCLUDE\EVAL\PAWN_H
+#define INCLUDE\EVAL\PAWN_H
+
+#endif /* INCLUDE\EVAL\PAWN_H */

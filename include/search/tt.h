@@ -1,0 +1,4 @@
+#ifndef INCLUDE\SEARCH\TT_H
+#define INCLUDE\SEARCH\TT_H
+
+#endif /* INCLUDE\SEARCH\TT_H */

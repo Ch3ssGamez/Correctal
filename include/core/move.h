@@ -1,0 +1,4 @@
+#ifndef INCLUDE\CORE\MOVE_H
+#define INCLUDE\CORE\MOVE_H
+
+#endif /* INCLUDE\CORE\MOVE_H */

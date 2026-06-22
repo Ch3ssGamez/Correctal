@@ -1,0 +1,4 @@
+#ifndef INCLUDE\CORE\STATE_H
+#define INCLUDE\CORE\STATE_H
+
+#endif /* INCLUDE\CORE\STATE_H */

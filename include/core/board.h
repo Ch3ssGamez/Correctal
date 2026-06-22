@@ -1,0 +1,4 @@
+#ifndef INCLUDE\CORE\BOARD_H
+#define INCLUDE\CORE\BOARD_H
+
+#endif /* INCLUDE\CORE\BOARD_H */

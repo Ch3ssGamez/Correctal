@@ -1,0 +1,4 @@
+#ifndef INCLUDE\CORE\TYPES_H
+#define INCLUDE\CORE\TYPES_H
+
+#endif /* INCLUDE\CORE\TYPES_H */
